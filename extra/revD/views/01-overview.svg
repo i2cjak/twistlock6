@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1500" height="960" viewBox="0 0 1500 960">
+<rect x="0" y="0" width="1500" height="960" fill="#f5f9fb" />
+<rect x="0" y="0" width="1500" height="128" fill="#113046" />
+<rect x="40" y="31" width="7" height="68" fill="#ffb056" />
+<text x="68" y="51" font-family="Lato, sans-serif" font-size="19" font-weight="800" fill="#9bdbd3" text-anchor="start">TWISTLOCK    /    SWD 6      •      REV D</text>
+<text x="68" y="99" font-family="Lato, sans-serif" font-size="41" font-weight="850" fill="white" text-anchor="start">A quarter-turn probe with off-the-shelf guides</text>
+<text x="1452" y="81" font-family="Lato, sans-serif" font-size="25" font-weight="700" fill="#d4e7ee" text-anchor="end">01    /    03</text><defs><clipPath id="cd_exploded"><rect x="40" y="154" width="487" height="718" rx="8"/></clipPath></defs><g clip-path="url(#cd_exploded)"><image x="-368" y="62" width="1240" height="930.0" xlink:href="d_exploded.png"/></g><defs><clipPath id="cy0"><rect x="547" y="154" width="434" height="283" rx="8"/></clipPath></defs><g clip-path="url(#cy0)"><image x="-256" y="-829" width="2040" height="1632.0" xlink:href="y0.png"/></g><defs><clipPath id="ckeys"><rect x="1000" y="154" width="460" height="283" rx="8"/></clipPath></defs><g clip-path="url(#ckeys)"><image x="351" y="-668" width="1758" height="1406.4" xlink:href="keys.png"/></g><text x="550" y="478" font-family="Lato, sans-serif" font-size="25" font-weight="810" fill="#007664" text-anchor="start">Locked   /   1.20 mm coupon</text>
+<text x="1000" y="478" font-family="Lato, sans-serif" font-size="25" font-weight="810" fill="#007664" text-anchor="start">Guide section   /   Y = 1.12</text>
+<text x="550" y="515" font-family="Lato, sans-serif" font-size="21" font-weight="570" fill="#113046" text-anchor="start">The T seats under the board. Each</text>
+<text x="550" y="544" font-family="Lato, sans-serif" font-size="21" font-weight="570" fill="#113046" text-anchor="start">plunger takes 0.50 mm nominal stroke.</text>
+<text x="1000" y="515" font-family="Lato, sans-serif" font-size="21" font-weight="570" fill="#113046" text-anchor="start">The 4 mm pins project 1.40 and 1.20 mm.</text>
+<text x="1000" y="544" font-family="Lato, sans-serif" font-size="21" font-weight="570" fill="#113046" text-anchor="start">Their different diameters key the plug.</text>
+<rect x="547" y="583" width="913" height="289" fill="#e0eeee" rx="10"/><text x="578" y="635" font-family="Lato, sans-serif" font-size="29" font-weight="840" fill="#007664" text-anchor="start">How the larger follower changes the fit</text>
+<text x="578" y="701" font-family="Lato, sans-serif" font-size="39" font-weight="840" fill="#113046" text-anchor="start">188 MPa</text>
+<text x="578" y="738" font-family="Lato, sans-serif" font-size="21" font-weight="600" fill="#113046" text-anchor="start">Root bending</text>
+<text x="865" y="701" font-family="Lato, sans-serif" font-size="39" font-weight="840" fill="#113046" text-anchor="start">1.65 µm</text>
+<text x="865" y="738" font-family="Lato, sans-serif" font-size="21" font-weight="600" fill="#113046" text-anchor="start">Elastic deflection</text>
+<text x="1150" y="701" font-family="Lato, sans-serif" font-size="39" font-weight="840" fill="#113046" text-anchor="start">22 µm</text>
+<text x="1150" y="738" font-family="Lato, sans-serif" font-size="21" font-weight="600" fill="#113046" text-anchor="start">Max radial play</text>
+<text x="578" y="798" font-family="Lato, sans-serif" font-size="23" font-weight="570" fill="#113046" text-anchor="start">At the same 3.2 N guide load, Rev C gave 347 MPa and 4.15 µm.</text>
+<text x="578" y="834" font-family="Lato, sans-serif" font-size="23" font-weight="570" fill="#113046" text-anchor="start">Clearance still sets the play. Measure the pins and finished holes together.</text>
+<rect y="900" width="1500" height="60" fill="#113046"/><text x="40" y="938" font-family="Lato, sans-serif" font-size="20" font-weight="600" fill="#e2eff1" text-anchor="start">Exploded view at left    /    Sections from the locked CAD model    /    Calculated loads, physical testing pending</text>
+<text x="1457" y="938" font-family="Lato, sans-serif" font-size="17" font-weight="800" fill="#ffb056" text-anchor="end">ENGINEERING PROTOTYPE</text>
+</svg>

@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>boards/tl6d_probe/tl6d_probe.kicad_sch</source>
+    <date>2026-12-14T21:53:19</date>
+    <tool>Eeschema 10.99.0-bp.13.6</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>TwistLock 6 D    /    SWD probe</title>
+        <company/>
+        <rev>D</rev>
+        <date>2026-12-14</date>
+        <source>tl6d_probe.kicad_sch</source>
+        <comment number="1" value="Passive probe    |    VTREF is a sense input at the debugger"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="J1">
+      <value>SH-06</value>
+      <footprint>TwistLock:TL6_SH06</footprint>
+      <description>Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="LCSC">C160405</field>
+        <field name="MPN">SM06B-SRSS-TB(LF)(SN)</field>
+        <field name="Manufacturer">JST</field>
+        <field name="Footprint">TwistLock:TL6_SH06</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x06" description="Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="LCSC" value="C160405"/>
+      <property name="MPN" value="SM06B-SRSS-TB(LF)(SN)"/>
+      <property name="Manufacturer" value="JST"/>
+      <property name="Sheetname" value="tl6d_probe"/>
+      <property name="Sheetfile" value="tl6d_probe.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>37bd648a-39ab-4428-938d-2a9d20b17918</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="P1">
+      <value>0950</value>
+      <footprint>TwistLock:MillMax_0950</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="MPN">0950-0-15-20-64-14-11-0</field>
+        <field name="Manufacturer">Mill-Max</field>
+        <field name="Footprint">TwistLock:MillMax_0950</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="MPN" value="0950-0-15-20-64-14-11-0"/>
+      <property name="Manufacturer" value="Mill-Max"/>
+      <property name="Sheetname" value="tl6d_probe"/>
+      <property name="Sheetfile" value="tl6d_probe.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1eddc22e-d657-434f-adbd-e5c2821f7e51</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="P2">
+      <value>0950</value>
+      <footprint>TwistLock:MillMax_0950</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="MPN">0950-0-15-20-64-14-11-0</field>
+        <field name="Manufacturer">Mill-Max</field>
+        <field name="Footprint">TwistLock:MillMax_0950</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="MPN" value="0950-0-15-20-64-14-11-0"/>
+      <property name="Manufacturer" value="Mill-Max"/>
+      <property name="Sheetname" value="tl6d_probe"/>
+      <property name="Sheetfile" value="tl6d_probe.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>39e57d91-43f7-4af9-8796-422c46a5892a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="P3">
+      <value>0950</value>
+      <footprint>TwistLock:MillMax_0950</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="MPN">0950-0-15-20-64-14-11-0</field>
+        <field name="Manufacturer">Mill-Max</field>
+        <field name="Footprint">TwistLock:MillMax_0950</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="MPN" value="0950-0-15-20-64-14-11-0"/>
+      <property name="Manufacturer" value="Mill-Max"/>
+      <property name="Sheetname" value="tl6d_probe"/>
+      <property name="Sheetfile" value="tl6d_probe.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a73fc699-79d9-419e-891f-67e9bf671ed7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="P4">
+      <value>0950</value>
+      <footprint>TwistLock:MillMax_0950</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="MPN">0950-0-15-20-64-14-11-0</field>
+        <field name="Manufacturer">Mill-Max</field>
+        <field name="Footprint">TwistLock:MillMax_0950</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="MPN" value="0950-0-15-20-64-14-11-0"/>
+      <property name="Manufacturer" value="Mill-Max"/>
+      <property name="Sheetname" value="tl6d_probe"/>
+      <property name="Sheetfile" value="tl6d_probe.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>168748e9-3ea8-442f-a428-ae4f4bdbe03e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="P5">
+      <value>0950</value>
+      <footprint>TwistLock:MillMax_0950</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="MPN">0950-0-15-20-64-14-11-0</field>
+        <field name="Manufacturer">Mill-Max</field>
+        <field name="Footprint">TwistLock:MillMax_0950</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="MPN" value="0950-0-15-20-64-14-11-0"/>
+      <property name="Manufacturer" value="Mill-Max"/>
+      <property name="Sheetname" value="tl6d_probe"/>
+      <property name="Sheetfile" value="tl6d_probe.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8564d89f-21c1-4ad0-9861-01834757759f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="P6">
+      <value>0950</value>
+      <footprint>TwistLock:MillMax_0950</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="MPN">0950-0-15-20-64-14-11-0</field>
+        <field name="Manufacturer">Mill-Max</field>
+        <field name="Footprint">TwistLock:MillMax_0950</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="MPN" value="0950-0-15-20-64-14-11-0"/>
+      <property name="Manufacturer" value="Mill-Max"/>
+      <property name="Sheetname" value="tl6d_probe"/>
+      <property name="Sheetfile" value="tl6d_probe.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e175cf94-c769-41ef-bb8b-9c0a1134b138</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Connector" part="TestPoint">
+      <description>test point</description>
+      <footprints>
+        <fp>Pin*</fp>
+        <fp>Test*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">TestPoint</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_01x06">
+      <description>Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x06</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+        <pin num="5" name="Pin_5" type="passive"/>
+        <pin num="6" name="Pin_6" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Connector">
+      <uri>${KICAD10_SYMBOL_DIR}/Connector.kicad_symdir</uri>
+    </library>
+    <library logical="Connector_Generic">
+      <uri>${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_symdir</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="GND" class="Default">
+      <node ref="J1" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="P3" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="2" name="SWCLK" class="Debug,Default">
+      <node ref="J1" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+      <node ref="P4" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="3" name="SWDIO" class="Debug,Default">
+      <node ref="J1" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="P2" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="4" name="SWO" class="Debug,Default">
+      <node ref="J1" pin="5" pinfunction="Pin_5_5" pintype="passive"/>
+      <node ref="P5" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="5" name="VTREF" class="Default">
+      <node ref="J1" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="P1" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="6" name="nRESET" class="Reset,Default">
+      <node ref="J1" pin="6" pinfunction="Pin_6_6" pintype="passive"/>
+      <node ref="P6" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+  </nets>
+</export>

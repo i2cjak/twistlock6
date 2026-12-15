@@ -1,0 +1,4 @@
+(fp_lib_table
+ (version 7)
+ (lib (name "TwistLock")(type "KiCad")(uri "${KIPRJMOD}/../twistlock_probe/TwistLock.pretty")(options "")(descr "Shared TL6 library"))
+)

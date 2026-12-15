@@ -1,0 +1,62 @@
+[
+  {
+    "source": "mouser",
+    "observed_at": "2026-12-15T00:48:11+00:00",
+    "mpn": "0950-0-15-20-64-14-11-0",
+    "maker": "Mill-Max",
+    "sku": "575-950015206414110",
+    "stock": 5559,
+    "link": "https://www.mouser.ca/en/ProductDetail/Mill-Max/0950-0-15-20-64-14-11-0?qs=Rp5uXu7WBW9LG1wC%2F4qaxA%3D%3D"
+  },
+  {
+    "source": "fab live",
+    "observed_at": "2026-12-14 ET, Rev D stock check",
+    "mpn": "SM06B-SRSS-TB(LF)(SN)",
+    "maker": "JST",
+    "sku": "C160405",
+    "stock": 57009,
+    "library": "extended"
+  },
+  {
+    "source": "digikey",
+    "observed_at": "2026-12-15T00:51:42+00:00",
+    "mpn": "9200-25ML",
+    "maker": "MG Chemicals",
+    "sku": "473-1263-ND",
+    "stock": 45,
+    "link": "https://www.digikey.com/en/products/detail/mg-chemicals/9200-25ML/7595387"
+  },
+  {
+    "maker": "Lee Spring",
+    "mpn": "LC 022B 03 S",
+    "source": "manufacturer",
+    "stock": "catalogued, quantity unconfirmed",
+    "link": "https://www.leespring.com/product/compression-spring-lc022b03s-stainless-steel"
+  },
+  {
+    "maker": "SparkFun",
+    "mpn": "PRT-10361",
+    "stock": "listed, optional cable",
+    "link": "https://www.sparkfun.com/jst-sh-jumper-6-wire-assembly-8.html"
+  },
+  {
+    "maker": "Uxcell",
+    "mpn": null,
+    "sku": "1546124346",
+    "link": "https://business.walmart.com/ip/0-8x4mm-Dowel-Pins-20-Pack-Round-Head-Flat-Chamfered-End-Dowel-Pin/1546124346",
+    "source": "Retail candidate",
+    "size_mm": "0.8 x 4",
+    "stock": "Listed as pack of 20. Quantity, temper, end form and diameter tolerance not confirmed.",
+    "observed_at": "2026-12-14 ET"
+  },
+  {
+    "maker": "Uxcell",
+    "mpn": null,
+    "sku": "1637168844",
+    "link": "https://business.walmart.com/ip/0-6x4mm-Dowel-Pins-20-Pack-Round-Head-Flat-Chamfered-End-Dowel-Pin/1637168844",
+    "source": "Retail candidate",
+    "size_mm": "0.6 x 4",
+    "stock": "Listed as pack of 20. Quantity, temper, end form and diameter tolerance not confirmed.",
+    "observed_at": "2026-12-14 ET"
+  }
+]

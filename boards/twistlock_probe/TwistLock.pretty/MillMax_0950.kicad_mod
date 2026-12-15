@@ -1,0 +1,118 @@
+(footprint "MillMax_0950"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Mill-Max 0950 SMT round tip, 4.216 mm free")
+	(tags "SWD TwistLock")
+	(property "Reference" "REF**"
+		(at 0 -1.6 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "0b4ea4aa-1189-4c87-9f5e-1ff10452172f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MillMax_0950"
+		(at 0 1.6 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "44cd053a-cbe1-4a18-bb34-28c406c11d25")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 1.6 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "952d6663-93e7-411e-942a-3685f5394386")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 1.6 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bf7269f4-f703-440e-854e-a5cbf689aee2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.66 -0.66)
+		(end 0.66 -0.66)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a60046e4-54a8-4ec4-96c6-12069185f631")
+	)
+	(fp_line
+		(start -0.66 0.66)
+		(end -0.66 -0.66)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "539a0ad6-eefd-4581-89e4-10a37f61dbb1")
+	)
+	(fp_line
+		(start 0.66 -0.66)
+		(end 0.66 0.66)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e4f96614-f8f9-444c-a6ba-bebd315431ff")
+	)
+	(fp_line
+		(start 0.66 0.66)
+		(end -0.66 0.66)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6d91b2ac-35d6-4dad-9bc2-9c1d36ca79fc")
+	)
+	(pad "1" smd circle
+		(at 0 0)
+		(size 1 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "26229144-40c7-4144-a7dd-2ef1c3300020")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../../mech/pogo_free.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,19 @@
+{
+  "kind": "cnc",
+  "name": "TL6 D • Quarter-turn cam",
+  "source": "d_button.step",
+  "qty": 1,
+  "order": false,
+  "options": {
+    "material": "aluminum_6061",
+    "finish": "hard_anodize",
+    "tolerance": 0.02
+  },
+  "features": {
+    "volume_cm3": 0.3327713,
+    "area_cm2": 3.5590944,
+    "size_x_mm": 9.69116,
+    "size_y_mm": 9.69116,
+    "size_z_mm": 9.45
+  }
+}

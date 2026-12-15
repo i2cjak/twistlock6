@@ -1,0 +1,497 @@
+(kicad_sch
+	(version 20261130)
+	(generator "eeschema")
+	(generator_version "10.99")
+	(uuid "6ce2a534-ac00-4063-8d7a-c4be829be69d")
+	(paper "A4")
+	(title_block
+		(title "TL6 D   /   Contact and latch gauge")
+		(date "2026-12-14")
+		(rev "D")
+	)
+	(lib_symbols
+		(symbol "TwistLock:TL6_Target"
+			(pin_names
+				(offset 0.762)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TL6_Target"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "TwistLock:TL6_Target"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TL6_Target"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TL6_Target_0_1"
+				(rectangle
+					(start -5.08 6.35)
+					(end 5.08 -8.89)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center 3.175 5.08)
+					(radius 0.5334)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 3.175 2.54)
+					(radius 0.5334)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 3.175 0)
+					(radius 0.5334)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 3.175 -2.54)
+					(radius 0.5334)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 3.175 -5.08)
+					(radius 0.5334)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 3.175 -7.62)
+					(radius 0.5334)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TL6_Target_1_1"
+				(pin passive line
+					(at -7.62 5.08 0)
+					(length 2.54)
+					(name "VTref"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "SWDIO"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "SWCLK"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -5.08 0)
+					(length 2.54)
+					(name "SWO"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -7.62 0)
+					(length 2.54)
+					(name "~{RESET}"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(rectangle
+		(start 90.17 13.97)
+		(end 156.21 54.61)
+		(stroke
+			(width 0.2)
+			(type dash)
+			(color 20 143 119 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "7fd65f15-8f59-4405-ac02-8ccc9ce83845")
+	)
+	(text "2. No component is fitted. The STEP shows the removable plug at 1.20 mm."
+		(exclude_from_sim no)
+		(at 90.17 68.58 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 51 51 51 1)
+			)
+			(justify left)
+		)
+		(uuid "2ea40f0a-368a-491f-be6e-d98cf6f3a176")
+	)
+	(text "4. On a live design connect the six pins to target SWD and remove the NC flags."
+		(exclude_from_sim no)
+		(at 90.17 73.66 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 51 51 51 1)
+			)
+			(justify left)
+		)
+		(uuid "30c84a27-325b-4e09-9968-62280189632f")
+	)
+	(text "1. All pads are independent. This board tests mechanical fit only."
+		(exclude_from_sim no)
+		(at 90.17 66.04 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 51 51 51 1)
+			)
+			(justify left)
+		)
+		(uuid "75985bef-a6af-4591-84a7-abc48967720d")
+	)
+	(text "Unpopulated contact coupon"
+		(exclude_from_sim no)
+		(at 92.07 16.37 0)
+		(effects
+			(font
+				(size 2.2 2.2)
+				(bold yes)
+				(color 20 143 119 1)
+			)
+			(justify left)
+		)
+		(uuid "95773dc9-a5ba-4f74-a9c7-44eb74168d5f")
+	)
+	(text "3. ENIG lands, no paste. Route the unplated vertical 1.40 x 2.80 slot, R0.70 ends."
+		(exclude_from_sim no)
+		(at 90.17 71.12 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 51 51 51 1)
+			)
+			(justify left)
+		)
+		(uuid "a4d621f0-c098-4dc2-92b3-44d3dcf8874f")
+	)
+	(text "DESIGN NOTES"
+		(exclude_from_sim no)
+		(at 90.17 62.23 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+				(color 51 51 51 1)
+			)
+			(justify left)
+		)
+		(uuid "fb4fb5b0-09b9-43d0-bae0-312365f7b1ec")
+	)
+	(no_connect
+		(at 114.3 30.48)
+		(uuid "58148163-44d8-4740-b11b-b8295b2a6862")
+	)
+	(no_connect
+		(at 114.3 40.64)
+		(uuid "588397cc-1b6a-46c0-b48f-4480d8bbbb52")
+	)
+	(no_connect
+		(at 114.3 35.56)
+		(uuid "605fbf4b-d513-49c8-852a-9fb084f28dea")
+	)
+	(no_connect
+		(at 114.3 43.18)
+		(uuid "7e3c032d-5472-4981-8e75-245a4d6aa0e0")
+	)
+	(no_connect
+		(at 114.3 33.02)
+		(uuid "84cb2dfb-25b6-4023-a543-f20d4e1d7f11")
+	)
+	(no_connect
+		(at 114.3 38.1)
+		(uuid "8e7a1a4d-f7e1-41c3-bb93-80cd47195817")
+	)
+	(symbol
+		(lib_id "TwistLock:TL6_Target")
+		(at 121.92 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "e1d89d4a-785d-42bc-b8f6-8ad5738192c4")
+		(property "Reference" "J1"
+			(at 121.92 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TL6D_Target"
+			(at 121.92 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TwistLock:TL6D_Target"
+			(at 121.92 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 121.92 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DNP-PRINTED"
+			(at 121.92 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6dfe18d3-1ef5-4576-afc8-018d69a9323c")
+		)
+		(pin "2"
+			(uuid "8ad195f5-8c41-4383-bdef-946ce48d66f8")
+		)
+		(pin "3"
+			(uuid "c3b0b609-a8e0-4619-9086-38aba6d6c461")
+		)
+		(pin "4"
+			(uuid "20cc3cf7-58ff-4a93-a0da-4a7e7ea7aea2")
+		)
+		(pin "5"
+			(uuid "af7239b5-fef2-411e-a12c-b3845f905474")
+		)
+		(pin "6"
+			(uuid "d861bd3f-12a0-4ba2-8ccb-f96c65ad65ea")
+		)
+		(instances
+			(project "tl6d_coupon"
+				(path "/6ce2a534-ac00-4063-8d7a-c4be829be69d"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

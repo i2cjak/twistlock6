@@ -1,0 +1,19 @@
+{
+  "kind": "cnc",
+  "name": "TL6 D • Finished T spindle",
+  "source": "d_drawbar.step",
+  "qty": 1,
+  "order": false,
+  "options": {
+    "material": "stainless_304",
+    "finish": "none",
+    "tolerance": 0.02
+  },
+  "features": {
+    "volume_cm3": 0.0125059,
+    "area_cm2": 0.5635173,
+    "size_x_mm": 17.71,
+    "size_y_mm": 2.24,
+    "size_z_mm": 1.0
+  }
+}

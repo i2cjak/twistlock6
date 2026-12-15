@@ -1,0 +1,19 @@
+{
+  "kind": "cnc",
+  "name": "TL6 D • T-slot guide",
+  "source": "d_nose.step",
+  "qty": 1,
+  "order": false,
+  "options": {
+    "material": "fr4",
+    "finish": "none",
+    "tolerance": 0.02
+  },
+  "features": {
+    "volume_cm3": 0.0978855,
+    "area_cm2": 2.4108445,
+    "size_x_mm": 7.0,
+    "size_y_mm": 5.4,
+    "size_z_mm": 3.72
+  }
+}

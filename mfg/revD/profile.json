@@ -1,0 +1,246 @@
+{
+  "updated": "2026-12-15",
+  "source": "Backplane fab_profile",
+  "limits": [
+    {
+      "key": "layers_max",
+      "limit": 32,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-12-15"
+    },
+    {
+      "key": "track_min",
+      "limit": 0.1,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-12-15"
+    },
+    {
+      "key": "space_min",
+      "limit": 0.1,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-12-15"
+    },
+    {
+      "key": "drill_min",
+      "limit": 0.2,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-12-15"
+    },
+    {
+      "key": "drill_max",
+      "limit": 6.3,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-12-15"
+    },
+    {
+      "key": "via_hole_min",
+      "limit": 0.2,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-12-15"
+    },
+    {
+      "key": "via_diameter_min",
+      "limit": 0.45,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-12-15"
+    },
+    {
+      "key": "via_ring_min",
+      "limit": 0.05,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-12-15"
+    },
+    {
+      "key": "pth_ring_min",
+      "limit": 0.18,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-12-15"
+    },
+    {
+      "key": "pth_hole_min",
+      "limit": 0.5,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-11-12"
+    },
+    {
+      "key": "npth_min",
+      "limit": 0.5,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-12-15"
+    },
+    {
+      "key": "plated_slot_min",
+      "limit": 0.5,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-12-15"
+    },
+    {
+      "key": "npth_slot_min",
+      "limit": 1,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-12-15"
+    },
+    {
+      "key": "via_hole_to_hole_min",
+      "limit": 0.2,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-12-15"
+    },
+    {
+      "key": "pad_hole_to_hole_min",
+      "limit": 0.45,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-12-15"
+    },
+    {
+      "key": "castellated_hole_min",
+      "limit": 0.5,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-12-15"
+    },
+    {
+      "key": "via_to_track_min",
+      "limit": 0.2,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-12-15"
+    },
+    {
+      "key": "pth_to_track_min",
+      "limit": 0.28,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-12-15"
+    },
+    {
+      "key": "npth_to_track_min",
+      "limit": 0.2,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-12-15"
+    },
+    {
+      "key": "pad_to_track_min",
+      "limit": 0.1,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-12-15"
+    },
+    {
+      "key": "smd_pad_to_pad_min",
+      "limit": 0.15,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-12-15"
+    },
+    {
+      "key": "copper_to_edge_min",
+      "limit": 0.2,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-12-15"
+    },
+    {
+      "key": "copper_to_vcut_min",
+      "limit": 0.4,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-12-15"
+    },
+    {
+      "key": "silk_line_min",
+      "limit": 0.15,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-12-15"
+    },
+    {
+      "key": "silk_text_height_min",
+      "limit": 1,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-12-15"
+    },
+    {
+      "key": "pad_to_silk_min",
+      "limit": 0.15,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-12-15"
+    },
+    {
+      "key": "mask_bridge_min",
+      "limit": 0.1,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-12-15"
+    },
+    {
+      "key": "mask_expansion",
+      "limit": 0,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-11-12"
+    },
+    {
+      "key": "board_min",
+      "limit": 3,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-12-15"
+    },
+    {
+      "key": "board_max_x",
+      "limit": 670,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-12-15"
+    },
+    {
+      "key": "board_max_y",
+      "limit": 600,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-12-15"
+    },
+    {
+      "key": "thicknesses",
+      "limit": [
+        0.4,
+        0.6,
+        0.8,
+        1,
+        1.2,
+        1.6,
+        2
+      ],
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-11-12"
+    },
+    {
+      "key": "finishes",
+      "limit": [
+        "hasl",
+        "hasl_lead_free",
+        "enig",
+        "osp"
+      ],
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-11-12"
+    },
+    {
+      "key": "hole_tolerance_plus",
+      "limit": 0.13,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-12-15"
+    },
+    {
+      "key": "hole_tolerance_minus",
+      "limit": 0.08,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-12-15"
+    },
+    {
+      "key": "castellated",
+      "limit": true,
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-11-12"
+    },
+    {
+      "key": "via_types",
+      "limit": [
+        "through",
+        "plugged",
+        "epoxy_filled",
+        "copper_filled"
+      ],
+      "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "observed": "2026-11-12"
+    }
+  ]
+}

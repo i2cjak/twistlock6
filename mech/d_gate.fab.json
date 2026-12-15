@@ -1,0 +1,19 @@
+{
+  "kind": "cnc",
+  "name": "TL6 D • Fixed gate post",
+  "source": "d_gate.step",
+  "qty": 1,
+  "order": false,
+  "options": {
+    "material": "stainless_304",
+    "finish": "none",
+    "tolerance": 0.02
+  },
+  "features": {
+    "volume_cm3": 0.0801534,
+    "area_cm2": 1.3265364,
+    "size_x_mm": 10.07,
+    "size_y_mm": 5.0,
+    "size_z_mm": 5.0
+  }
+}

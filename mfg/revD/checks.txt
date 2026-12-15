@@ -1,0 +1,20 @@
+coupon  • ERC, DRC, parity, outlines, CAM and pin checks passed
+probe  • ERC, DRC, parity, outlines, CAM and pin checks passed
+SolidCraft • 34 clear checks including both loaded fixtures and four 0.020 offsets, six correctly blocked attempts
+All 24 nominal lock / depressed motion combinations and all six plunger positions checked
+Verified local 6.40 × 3.70 rear keepout, model link, DNP, finished pin centers, diameters and 4 mm lengths.
+Nominal pad and hole span 6.040 × 3.010 mm, 18.1804 mm². Area below NL 0.938%, above C 7.36%.
+Pad gap 0.3283, copper-slot 0.2648, copper-guide 0.3136, NPTH web 1.5975 mm.
+Nose bore to R0.64 cutter path 0.1536 edge web, nest web 0.3383, collar gap 0.1873 mm.
+Accepted fit only • spacing 5.30008, perpendicular offset 2.08298, radial float 0.0175–0.0220, yaw <= 0.563°, tip shift 0.1005, edge margin 0.1395, adjacent clearance 0.4028 mm.
+Conservative lateral motion due to pilot clearance and pattern error at socket, distance <= 11.5 from datum line, 0.1390 mm one-sided.
+At 1° approach the short straight guide leads the blade by >= 0.0484 mm with <= 0.14 lead-in. Blade slot reserve 0.0215. Locked overhang 0.2735 before edge break.
+Screened combined preload, centered 0.25 N pull, horizontal load at z<=8.26, effective seat radius >=2.55 and bias <=1.25 N mm
+t 0.72 • net clamp 5.10 N, lateral lift 1.139 N, lift at 1 N side load with 0.782 N axial, flex estimate 0.761°, free turn >= 1.50 mm
+t 1.20 • net clamp 6.36 N, lateral lift 1.469 N, lift at 1 N side load with 2.045 N axial, flex estimate 0.164°, free turn >= 1.02 mm
+t 1.76 • net clamp 7.84 N, lateral lift 1.854 N, lift at 1 N side load with 3.518 N axial, flex estimate 0.052°, free turn >= 0.46 mm
+C follower, 3.2 N • 8.96 MPa projected bearing, 347.3 MPa root bending, 0.00415 mm elastic deflection
+D follower, 3.2 N • 7.46 MPa projected bearing, 187.8 MPa root bending, 0.00165 mm elastic deflection
+D lead, 3.2 N • 5.58 MPa projected bearing, 91.8 MPa root bending, 0.00082 mm elastic deflection
+Estimated transverse demand <=0.190 N per plunger assuming friction <=0.30, tilt <=0.90°. Stroke 0.37–0.63 mm subject to inspection.
+Production hold. Matched clearances, guided entry, tilt, proof strength, stock tolerances, wear and continuity require physical verification.

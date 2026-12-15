@@ -1,0 +1,19 @@
+{
+  "kind": "cnc",
+  "name": "TL6 D • Tool 02 · height bridge",
+  "source": "d_bridge.step",
+  "qty": 1,
+  "order": false,
+  "options": {
+    "material": "aluminum_6061",
+    "finish": "none",
+    "tolerance": 0.02
+  },
+  "features": {
+    "volume_cm3": 1.8403802,
+    "area_cm2": 13.7540094,
+    "size_x_mm": 42.0,
+    "size_y_mm": 8.0,
+    "size_z_mm": 6.0
+  }
+}

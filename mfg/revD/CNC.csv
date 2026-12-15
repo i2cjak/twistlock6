@@ -1,0 +1,8 @@
+Item,Qty,STEP,Specification,Material,Finish,Use,Status
+N1,1,mech/d_nose.step,mech/d_nose.fab.json,fr4,none,Probe,Prototype quotation
+D1,1,mech/d_drawbar.step,mech/d_drawbar.fab.json,stainless_304,none,Probe,Prototype quotation
+K1,1,mech/d_button.step,mech/d_button.fab.json,aluminum_6061,hard_anodize,Probe,Prototype quotation
+G1,1,mech/d_gate.step,mech/d_gate.fab.json,stainless_304,none,Probe,Prototype quotation
+F1,1,mech/d_solder_jig.step,mech/d_solder_jig.fab.json,stainless_304,none,Tool,Prototype quotation
+F2,1,mech/d_bond_jig.step,mech/d_bond_jig.fab.json,aluminum_6061,none,Tool,Prototype quotation
+F3,1,mech/d_bridge.step,mech/d_bridge.fab.json,aluminum_6061,none,Tool,Prototype quotation

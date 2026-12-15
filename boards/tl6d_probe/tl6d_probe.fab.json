@@ -1,0 +1,19 @@
+{
+  "kind": "pcb",
+  "name": "TL6 D • SWD adapter",
+  "source": "tl6d_probe.kicad_pcb",
+  "qty": 5,
+  "order": false,
+  "options": {
+    "layers": 2,
+    "thickness_mm": 1.6,
+    "color": "green",
+    "finish": "enig",
+    "copper_oz": 1
+  },
+  "features": {
+    "width_mm": 14.2,
+    "height_mm": 16.0,
+    "min_drill_mm": 0.3
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "cnc",
+  "name": "TL6 D • Fixture 1 • shoulder nest",
+  "source": "d_solder_jig.step",
+  "qty": 1,
+  "order": false,
+  "options": {
+    "material": "stainless_304",
+    "finish": "none",
+    "tolerance": 0.02
+  },
+  "features": {
+    "volume_cm3": 6.3304292,
+    "area_cm2": 36.6897159,
+    "size_x_mm": 46.0,
+    "size_y_mm": 29.0,
+    "size_z_mm": 7.97
+  }
+}

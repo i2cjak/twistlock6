@@ -1,0 +1,59 @@
+{
+  "source": "KiCad IPC saved TL6D_Target",
+  "id": {
+    "library_nickname": "TwistLock",
+    "entry_name": "TL6D_Target"
+  },
+  "model": "${KIPRJMOD}/../../mech/d_plug_locked.step",
+  "relativeBackKeepout": {
+    "polygons": [
+      {
+        "outline": {
+          "nodes": [
+            {
+              "point": {
+                "x_nm": "-3200000",
+                "y_nm": "-1850000"
+              }
+            },
+            {
+              "point": {
+                "x_nm": "3200000",
+                "y_nm": "-1850000"
+              }
+            },
+            {
+              "point": {
+                "x_nm": "3200000",
+                "y_nm": "1850000"
+              }
+            },
+            {
+              "point": {
+                "x_nm": "-3200000",
+                "y_nm": "1850000"
+              }
+            }
+          ],
+          "closed": true
+        }
+      }
+    ]
+  },
+  "settings": {
+    "keepout_copper": true,
+    "keepout_vias": true,
+    "keepout_tracks": true,
+    "keepout_footprints": true,
+    "placement_source_type": "PRST_SHEET_NAME"
+  },
+  "origin": {
+    "x_nm": "100000000",
+    "y_nm": "100000000"
+  },
+  "attrs": {
+    "exclude_from_bill_of_materials": true,
+    "do_not_populate": true,
+    "mounting_style": "FMS_UNSPECIFIED"
+  }
+}

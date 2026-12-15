@@ -1,0 +1,241 @@
+{
+  "title": "TwistLock 6 D    /    SWD probe",
+  "rev": "D",
+  "paper": "A4",
+  "date": "2026-12-14",
+  "comments": [
+    "Passive probe    |    VTREF is a sense input at the debugger"
+  ],
+  "blocks": [
+    {
+      "title": "01    |    Cable   /   1.00 mm",
+      "color": "blue",
+      "parts": [
+        {
+          "ref": "J1",
+          "lib": "Connector_Generic:Conn_01x06",
+          "value": "SH-06",
+          "at": [
+            0,
+            0
+          ],
+          "fp": "TwistLock:TL6_SH06",
+          "mpn": "SM06B-SRSS-TB(LF)(SN)",
+          "fields": {
+            "Manufacturer": "JST",
+            "LCSC": "C160405"
+          }
+        }
+      ],
+      "labels": [
+        {
+          "pin": "J1.2",
+          "net": "SWDIO",
+          "stub": 4
+        },
+        {
+          "pin": "J1.4",
+          "net": "SWCLK",
+          "stub": 4
+        },
+        {
+          "pin": "J1.5",
+          "net": "SWO",
+          "stub": 4
+        },
+        {
+          "pin": "J1.6",
+          "net": "nRESET",
+          "stub": 4
+        }
+      ],
+      "power": [
+        {
+          "pin": "J1.1",
+          "net": "VTREF",
+          "stub": 14,
+          "drop": 3
+        },
+        {
+          "pin": "J1.3",
+          "net": "GND",
+          "stub": 24,
+          "drop": 3
+        }
+      ],
+      "flags": [
+        [
+          -24,
+          0
+        ],
+        [
+          -9,
+          -4
+        ]
+      ]
+    },
+    {
+      "title": "02    |    Spring contacts   /   viewed through probe PCB",
+      "color": "teal",
+      "parts": [
+        {
+          "ref": "P1",
+          "lib": "Connector:TestPoint",
+          "value": "0950",
+          "at": [
+            -21,
+            0
+          ],
+          "rot": 90,
+          "text": "left",
+          "mpn": "0950-0-15-20-64-14-11-0",
+          "fields": {
+            "Manufacturer": "Mill-Max"
+          },
+          "fp": "TwistLock:MillMax_0950"
+        },
+        {
+          "ref": "P2",
+          "lib": "Connector:TestPoint",
+          "value": "0950",
+          "at": [
+            -21,
+            18
+          ],
+          "rot": 90,
+          "text": "left",
+          "mpn": "0950-0-15-20-64-14-11-0",
+          "fields": {
+            "Manufacturer": "Mill-Max"
+          },
+          "fp": "TwistLock:MillMax_0950"
+        },
+        {
+          "ref": "P3",
+          "lib": "Connector:TestPoint",
+          "value": "0950",
+          "at": [
+            0,
+            18
+          ],
+          "rot": 90,
+          "text": "left",
+          "mpn": "0950-0-15-20-64-14-11-0",
+          "fields": {
+            "Manufacturer": "Mill-Max"
+          },
+          "fp": "TwistLock:MillMax_0950"
+        },
+        {
+          "ref": "P4",
+          "lib": "Connector:TestPoint",
+          "value": "0950",
+          "at": [
+            21,
+            18
+          ],
+          "rot": 90,
+          "text": "left",
+          "mpn": "0950-0-15-20-64-14-11-0",
+          "fields": {
+            "Manufacturer": "Mill-Max"
+          },
+          "fp": "TwistLock:MillMax_0950"
+        },
+        {
+          "ref": "P5",
+          "lib": "Connector:TestPoint",
+          "value": "0950",
+          "at": [
+            21,
+            0
+          ],
+          "rot": 90,
+          "text": "left",
+          "mpn": "0950-0-15-20-64-14-11-0",
+          "fields": {
+            "Manufacturer": "Mill-Max"
+          },
+          "fp": "TwistLock:MillMax_0950"
+        },
+        {
+          "ref": "P6",
+          "lib": "Connector:TestPoint",
+          "value": "0950",
+          "at": [
+            0,
+            0
+          ],
+          "rot": 90,
+          "text": "left",
+          "mpn": "0950-0-15-20-64-14-11-0",
+          "fields": {
+            "Manufacturer": "Mill-Max"
+          },
+          "fp": "TwistLock:MillMax_0950"
+        }
+      ],
+      "labels": [
+        {
+          "pin": "P2.1",
+          "net": "SWDIO",
+          "stub": 4
+        },
+        {
+          "pin": "P4.1",
+          "net": "SWCLK",
+          "stub": 4
+        },
+        {
+          "pin": "P5.1",
+          "net": "SWO",
+          "stub": 4
+        },
+        {
+          "pin": "P6.1",
+          "net": "nRESET",
+          "stub": 4
+        }
+      ],
+      "power": [
+        {
+          "pin": "P1.1",
+          "net": "VTREF",
+          "stub": 4,
+          "drop": 3
+        },
+        {
+          "pin": "P3.1",
+          "net": "GND",
+          "stub": 4,
+          "drop": 3
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "1. Mate only to TL6D_Target. Cable exits between P3 and P4.",
+    "2. Probe-side socket numbering is 1 to 1 with the target. Check the cable pinout.",
+    "3. Connect VTREF to target I/O supply sense. Do not power the target through J1.",
+    "4. H1 is the moving drawbar axis. Keep the spring seat free of exposed copper.",
+    "5. Solder P1 through P6 in a fixture. Gauge all six free tips before bonding the guide."
+  ],
+  "netclasses": [
+    {
+      "name": "Debug",
+      "color": "teal",
+      "nets": [
+        "SWDIO",
+        "SWCLK",
+        "SWO"
+      ]
+    },
+    {
+      "name": "Reset",
+      "color": "purple",
+      "nets": [
+        "nRESET"
+      ]
+    }
+  ]
+}

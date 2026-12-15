@@ -1,0 +1,52 @@
+1
+00:00:00,120 --> 00:00:01,900
+Tag-Connect, buddy. Get in the bin!
+
+2
+00:00:01,920 --> 00:00:02,660
+[Explosion]
+
+3
+00:00:02,670 --> 00:00:03,460
+Yep.
+
+4
+00:00:03,760 --> 00:00:05,740
+Blew the whole budget on that explosion.
+
+5
+00:00:05,920 --> 00:00:07,680
+Meet TwistLock 6.
+
+6
+00:00:07,920 --> 00:00:09,380
+Six spring contacts.
+
+7
+00:00:09,470 --> 00:00:10,910
+Two off-the-shelf pins.
+
+8
+00:00:11,010 --> 00:00:12,320
+Big pin first.
+
+9
+00:00:12,360 --> 00:00:14,990
+Push down, turn 90 degrees, and let go.
+
+10
+00:00:15,490 --> 00:00:17,350
+See that little bar underneath?
+
+11
+00:00:17,480 --> 00:00:19,360
+That's your lock. No clip.
+
+12
+00:00:19,530 --> 00:00:23,190
+The pad and hole pattern is even
+a hair smaller than the no-legs version.
+
+13
+00:00:23,310 --> 00:00:26,250
+It's open source. Go build one.

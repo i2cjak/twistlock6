@@ -1,0 +1,18 @@
+Item,Qty per probe,Maker,MPN,Availability at design review 2026-12-14 ET,Use
+P1-P6,6,Mill-Max,0950-0-15-20-64-14-11-0,Mouser 575-950015206414110 stock 5559,Fixture solder on B.Cu and screen
+J1,1,JST,SM06B-SRSS-TB(LF)(SN),Fab live C160405 extended stock 57009,F.Cu
+S1,1,Lee Spring,LC 022B 03 S,Manufacturer standard LC022B03S - quantity unconfirmed,Screen force vs height
+A1,as needed,MG Chemicals,9200-25ML,DigiKey 473-1263-ND stock 45,Bonding consumable
+W1,optional 1,SparkFun,PRT-10361,Manufacturer listed in stock,External flying leads
+L1,1,Uxcell,UNVERIFIED,Retail SKU 1546124346 / 20 pack,304 stainless 0.8 x 4 mm as supplied. Inspect fit. d_lead.step is a reference envelope.
+L2,1,Uxcell,UNVERIFIED,Retail SKU 1637168844 / 20 pack,304 stainless 0.6 x 4 mm as supplied. Inspect fit. d_follower.step is a reference envelope.
+PCB1,1,Custom,TL6-PROBE-D,Generated plots,ENIG 1.60 mm
+N1,1,Custom,TL6-NOSE-D,d_nose.step,Panel route and drill FR4
+D1,1,Custom,TL6-DRAWBAR-B,d_drawbar.step,Reused B spindle clocked 90 degrees relative to cam vs B
+D1-OP,process alternate,Custom,TL6-BLANK-B,drawbar_blank.step,Workholding allowance for D1 only
+K1,1,Custom,TL6-CAM-B,d_button.step,6061 hard anodize
+G1,1,Custom,TL6-GATE-B,d_gate.step,304 stationary stop
+Q1,fixture only,Custom,TL6-COUPON-D,Generated plots,Isolated ENIG lands
+F1,1 per bench,Custom,TL6-NEST-D,d_solder_jig.step,304 shoulder nest
+F2,1 per bench,Custom,TL6-CRADLE-D,d_bond_jig.step,6061 cradle
+F3,1 per bench,Custom,TL6-BRIDGE-B,d_bridge.step,6061 hold down

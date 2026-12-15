@@ -1,0 +1,19 @@
+{
+  "kind": "cnc",
+  "name": "TL6 D • Fixture 2 • assembly cradle",
+  "source": "d_bond_jig.step",
+  "qty": 1,
+  "order": false,
+  "options": {
+    "material": "aluminum_6061",
+    "finish": "none",
+    "tolerance": 0.02
+  },
+  "features": {
+    "volume_cm3": 8.2455437,
+    "area_cm2": 46.3362664,
+    "size_x_mm": 46.0,
+    "size_y_mm": 29.0,
+    "size_z_mm": 25.96
+  }
+}

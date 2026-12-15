@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1500" height="960" viewBox="0 0 1500 960">
+<rect x="0" y="0" width="1500" height="960" fill="#f5f9fb" />
+<rect x="0" y="0" width="1500" height="128" fill="#113046" />
+<rect x="40" y="31" width="7" height="68" fill="#ffb056" />
+<text x="68" y="51" font-family="Lato, sans-serif" font-size="19" font-weight="800" fill="#9bdbd3" text-anchor="start">TWISTLOCK    /    SWD 6      •      REV D</text>
+<text x="68" y="99" font-family="Lato, sans-serif" font-size="41" font-weight="850" fill="white" text-anchor="start">The compact guide and its assembly fixtures</text>
+<text x="1452" y="81" font-family="Lato, sans-serif" font-size="25" font-weight="700" fill="#d4e7ee" text-anchor="end">03    /    03</text>
+<defs><clipPath id="ac_assembly"><rect x="40" y="155" width="472" height="313"/></clipPath></defs><g clip-path="url(#ac_assembly)"><image x="-4.5" y="101.125" width="561" height="420.75" preserveAspectRatio="none" xlink:href="d_assembly.png"/></g>
+<defs><clipPath id="alandings"><rect x="525" y="155" width="452" height="313"/></clipPath></defs><g clip-path="url(#alandings)"><image x="-174" y="-382.25" width="1850" height="1387.5" preserveAspectRatio="none" xlink:href="landings.png"/></g>
+<defs><clipPath id="ac_nose"><rect x="990" y="155" width="470" height="313"/></clipPath></defs><g clip-path="url(#ac_nose)"><image x="952.5" y="107.125" width="545" height="408.75" preserveAspectRatio="none" xlink:href="d_nose.png"/></g>
+<text x="43" y="517" font-family="Lato, sans-serif" font-size="27" font-weight="850" fill="#007664" text-anchor="start">Locked probe</text>
+<text x="43" y="553" font-family="Lato, sans-serif" font-size="21" font-weight="500" fill="#113046" text-anchor="start">The bar seats across the short slot axis.</text>
+<text x="43" y="584" font-family="Lato, sans-serif" font-size="21" font-weight="500" fill="#113046" text-anchor="start">The cam and gate retain both 90° stops.</text>
+<text x="529" y="517" font-family="Lato, sans-serif" font-size="27" font-weight="850" fill="#007664" text-anchor="start">Six gold lands</text>
+<text x="529" y="553" font-family="Lato, sans-serif" font-size="21" font-weight="500" fill="#113046" text-anchor="start">Two offset keys engage before the tips.</text>
+<text x="529" y="584" font-family="Lato, sans-serif" font-size="21" font-weight="500" fill="#113046" text-anchor="start">The large pilot belongs at the upper left.</text>
+<text x="994" y="517" font-family="Lato, sans-serif" font-size="27" font-weight="850" fill="#007664" text-anchor="start">FR4 guide</text>
+<text x="994" y="553" font-family="Lato, sans-serif" font-size="21" font-weight="500" fill="#113046" text-anchor="start">Two connected pockets clear the barrels.</text>
+<text x="994" y="584" font-family="Lato, sans-serif" font-size="21" font-weight="500" fill="#113046" text-anchor="start">The thinnest ligament needs inspection.</text>
+<defs><clipPath id="ac_solder_jig"><rect x="40" y="625" width="447" height="235"/></clipPath></defs><g clip-path="url(#ac_solder_jig)"><image x="-4" y="541.875" width="535" height="401.25" preserveAspectRatio="none" xlink:href="d_solder_jig.png"/></g>
+<defs><clipPath id="ac_bond_setup"><rect x="502" y="625" width="450" height="235"/></clipPath></defs><g clip-path="url(#ac_bond_setup)"><image x="493" y="567" width="468" height="351" preserveAspectRatio="none" xlink:href="d_bond_setup.png"/></g>
+<text x="986" y="667" font-family="Lato, sans-serif" font-size="27" font-weight="850" fill="#007664" text-anchor="start">CNC assembly fixtures</text>
+<text x="986" y="703" font-family="Lato, sans-serif" font-size="21" font-weight="500" fill="#113046" text-anchor="start">A stepped stainless nest holds the six</text>
+<text x="986" y="734" font-family="Lato, sans-serif" font-size="21" font-weight="500" fill="#113046" text-anchor="start">barrel shoulders during soldering.</text>
+<text x="986" y="765" font-family="Lato, sans-serif" font-size="21" font-weight="500" fill="#113046" text-anchor="start">The cradle sets both pin projections.</text>
+<text x="986" y="796" font-family="Lato, sans-serif" font-size="21" font-weight="500" fill="#113046" text-anchor="start">Its fences hold the blade at 0° as</text>
+<text x="986" y="827" font-family="Lato, sans-serif" font-size="21" font-weight="500" fill="#113046" text-anchor="start">the spindle bond cures.</text>
+<rect x="0" y="900" width="1500" height="60" fill="#113046" />
+<text x="40" y="938" font-family="Lato, sans-serif" font-size="21" font-weight="600" fill="#e2eff1" text-anchor="start">Measured fits required    /    0.72–1.76 mm finished target    /    physical retention testing pending</text>
+<text x="1457" y="938" font-family="Lato, sans-serif" font-size="17" font-weight="800" fill="#ffb056" text-anchor="end">ENGINEERING PROTOTYPE</text>
+</svg>

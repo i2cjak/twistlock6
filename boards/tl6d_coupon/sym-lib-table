@@ -1,0 +1,4 @@
+(sym_lib_table
+ (version 7)
+ (lib (name "TwistLock")(type "KiCad")(uri "${KIPRJMOD}/../twistlock_probe/TwistLock.kicad_sym")(options "")(descr "Shared target symbol"))
+)
